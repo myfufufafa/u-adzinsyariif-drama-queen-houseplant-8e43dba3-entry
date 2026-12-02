@@ -97,9 +97,9 @@ Tiga ketukan K1-G yang bersih: setup spesifik (kamu menyiram succulent) → pela
 
 - [x] Entry memenuhi gate RULES.txt (62 karakter, 1–140, UTF-8, bukan whitespace)
 - [x] main.py 2× byte-identik (sha256: 5e08590835a247b33715841a7e2883b66c047597dfdceec5030099c734f6ead0)
-- [ ] Revisi via edit (≥2 pesan write/edit, file final bukan 1× tulis)
+- [x] Revisi via edit (≥2 pesan write/edit — main.py diedit setelah tulis; BRIEF/CANDIDATES dikoreksi via edit)
 - [ ] Kit check lolos (dikerjakan koordinator saat bundle)
-- [ ] `git status` bersih, tanpa file kit ter-commit
+- [x] `git status` bersih, tanpa file kit ter-commit
 - [x] BRIEF.md lengkap (semua seksi A–F terisi)
 - [x] CANDIDATES.md ada (bounty teks)
-- [ ] Tidak ada secret di repo/bundle (API key, claim code, keypair)
+- [x] Tidak ada secret di repo/bundle (API key, claim code, keypair) — grep bersih, satu-satunya hit adalah baris checklist ini sendiri
